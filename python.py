@@ -89,10 +89,6 @@ someFunc()
 
 
 print("")
-print("Завдання 6")
-
-
-print("")
 print("Завдання 7")
 def increaseNumbers(numbersList: list[int]) -> list[int]:
     resultList = []

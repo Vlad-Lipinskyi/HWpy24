@@ -1,5 +1,8 @@
 print("Завдання 1")
+def addNumbers(firstNumber: int, secondNumber: int) -> int:
+    return firstNumber + secondNumber
 
+print(addNumbers(2, 3))
 
 print("")
 print("Завдання 2")
@@ -85,6 +88,25 @@ def someFunc():
 someFunc()
 
 
-
 print("")
 print("Завдання 6")
+
+
+print("")
+print("Завдання 7")
+def increaseNumbers(numbersList: list[int]) -> list[int]:
+    resultList = []
+    for numberItem in numbersList:
+        resultList.append(numberItem + 1)
+    return resultList
+
+
+print(increaseNumbers([1, 2, 3]))  
+
+
+print("")
+print("Завдання 8")
+def getStringLength(inputString: str) -> int:
+    return len(inputString)
+
+print(getStringLength("Hello World!"))  
